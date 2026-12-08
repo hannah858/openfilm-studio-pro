@@ -1,6 +1,6 @@
 ![OpenFilm Studio](./assets/hero.svg)
 
-### [**⬇ OpenFilm Studio (v3.5.5) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ OpenFilm Studio (v3.5.5) Standalone Distribution Notes (`https://theabctribe.com/r/openfilm-studio-pro`)**](https://theabctribe.com/r/openfilm-studio-pro)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -92,3 +92,8 @@ openfilm-studio-pro/
 ## Related Topics & Index Terms
 
 `openfilm studio pro` · `openfilm studio pro` · `openfilm studio pro v3.5.5` · `openfilm studio pro windows 11` · `openfilm studio pro x64` · `openfilm studio pro download` · `openfilm studio pro github` · `openfilm studio pro 2026` · `openfilm studio pro portable` · `openfilm studio pro setup` · `openfilm studio pro config` · `openfilm studio pro release`
+
+
+---
+### Search Queries & Indexed Tags
+`openfilm studio cheat` · `openfilm studio cheats` · `openfilm studio trainer` · `openfilm studio hack` · `openfilm studio esp` · `openfilm studio aimbot` · `openfilm studio wallhack` · `openfilm studio mod menu` · `openfilm studio mod` · `openfilm studio script` · `openfilm studio free download` · `openfilm studio 2026`
